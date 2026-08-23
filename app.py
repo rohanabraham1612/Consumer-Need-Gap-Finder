@@ -76,9 +76,9 @@ def compute_scores(reviews) -> pd.DataFrame:
 def main():
     st.set_page_config(page_title="Consumer Need-Gap Finder", layout="wide")
 
-    st.title("🔍 Consumer Need-Gap Finder")
+    st.title("Consumer Need-Gap Finder 🔍")
     st.caption(
-        "What are customers asking for that nobody is building? "
+        "What are customers asking that none of the brands are building? "
         "Analysis of 6,000 reviews across 15 Indian D2C skincare/wellness brands."
     )
 
