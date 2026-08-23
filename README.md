@@ -85,7 +85,7 @@ python analyze.py
 
 ## Live demo
 
-[Add your deployed Streamlit Cloud link here once deployed]
+https://rohanabraham1612-consumer-need-gap-finder-app-4lz29g.streamlit.app
 
 ## Tech notes
 
